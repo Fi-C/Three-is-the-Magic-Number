@@ -1,0 +1,19 @@
+
+#include <iostream>
+
+int MultiplyByThree(int num)
+{
+    return num * 3;
+}
+
+int main()
+{
+    int number;
+    std::cout << "Enter a number: ";
+    std::cin >> number;
+
+    int result = MultiplyByThree(number);
+    std::cout << "3 x " << number << " is " << result << std::endl;
+
+    return 0;
+}
